@@ -1,0 +1,14 @@
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\obj\Debug\net8.0\NumGuessGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\obj\Debug\net8.0\NumGuessGame.AssemblyInfoInputs.cache
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\obj\Debug\net8.0\NumGuessGame.AssemblyInfo.cs
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\obj\Debug\net8.0\NumGuessGame.csproj.CoreCompileInputs.cache
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\bin\Debug\net8.0\NumGuessGame.exe
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\bin\Debug\net8.0\NumGuessGame.deps.json
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\bin\Debug\net8.0\NumGuessGame.runtimeconfig.json
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\bin\Debug\net8.0\NumGuessGame.dll
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\bin\Debug\net8.0\NumGuessGame.pdb
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\obj\Debug\net8.0\NumGuessGame.dll
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\obj\Debug\net8.0\refint\NumGuessGame.dll
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\obj\Debug\net8.0\NumGuessGame.pdb
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\obj\Debug\net8.0\NumGuessGame.genruntimeconfig.cache
+C:\Users\Krasn\source\repos\NumGuessGame\NumGuessGame\obj\Debug\net8.0\ref\NumGuessGame.dll
